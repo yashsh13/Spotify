@@ -98,8 +98,8 @@ API (Express.js)
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/soundwave.git
-cd soundwave
+git clone https://github.com/yashsh13/spotify.git
+cd spotify
 
 # 2. Start PostgreSQL and Redis
 docker compose up -d
